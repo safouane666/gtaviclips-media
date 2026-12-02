@@ -26,7 +26,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           f="analytics/$(date -u +%F).json"
-          if [ -n "$YT_REFRESH_TOKEN" ] && [ ! -f "$f" ]; then python3 yt_monitor.py --days 28 --retention 10 --out "$f"; fi
+          if [ -n "$YT_REFRESH_TOKEN" ] && [ ! -f "$f" ]; then python3 yt_monitor.py --days 28 --retention 10 --out "$f" || { echo "$(date -u +"%F %H:%M")  YouTube analytics FAILED - login probably expired: double-click E:\Clips\tools\renew_youtube_login.bat" >> posting.log; exit 1; }; fi
       - name: Save state
         if: always()
         run: |
