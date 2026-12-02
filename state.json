@@ -48,10 +48,10 @@
   "2026-12-05T17:00:00+01:00",
   "2026-12-05T21:00:00+01:00",
   "2026-12-06T17:00:00+01:00",
-  "2026-12-06T21:00:00+01:00"
+  "2026-12-06T21:00:00+01:00",
+  "2026-12-02T21:00:00+01:00"
  ],
  "recent": [
-  "Freyja",
   "Speed",
   "Mikkaa",
   "Freyja",
@@ -60,10 +60,10 @@
   "Asmongold",
   "Kai Cenat",
   "Freyja",
-  "Speed"
+  "Speed",
+  "Freyja"
  ],
  "recent_gender": [
-  "f",
   "m",
   "f",
   "f",
@@ -72,7 +72,8 @@
   "m",
   "m",
   "f",
-  "m"
+  "m",
+  "f"
  ],
  "booked": {
   "missmikkaa_009028": {
@@ -166,6 +167,20 @@
      "status": "scheduled"
     },
     "6b1049693097a936572778e8": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "freyja_018996": {
+   "slot": "2026-12-02T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_018996.mp4",
+   "posts": {
+    "6b104e288ed48685f8438be0": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b104e2826f83a23d9d07527": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -631,12 +646,11 @@
   }
  },
  "status": {
-  "checked": "2026-12-02T17:56+01:00",
-  "reels_waiting": 31,
+  "checked": "2026-12-02T17:58+01:00",
+  "reels_waiting": 13,
   "booked": 9
  },
  "tt_recent": [
-  "Freyja",
   "Speed",
   "Kai Cenat",
   "Mikkaa",
@@ -645,10 +659,10 @@
   "Freyja",
   "Mikkaa",
   "Kai Cenat",
-  "Speed"
+  "Speed",
+  "Freyja"
  ],
  "tt_recent_gender": [
-  "f",
   "m",
   "m",
   "f",
@@ -657,6 +671,7 @@
   "f",
   "f",
   "m",
-  "m"
+  "m",
+  "f"
  ]
 }
