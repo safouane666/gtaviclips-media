@@ -81,8 +81,12 @@ def pick(queue, st, tiktok):
     if hist_g:
         other = [s for s in allowed if by[s][0]["gender"] != hist_g[-1]]
         if other: allowed = other
+    # strategy (2026-12-02): post the strongest clips first - visual/physical comedy, animals, dances, fails
+    # (priority 3) beat dialogue/story clips that need context (priority 1)
+    best = {a: max(r.get("priority", 2) for r in by[a]) for a in allowed}
+    top = max(best.values()); allowed = [a for a in allowed if best[a] == top]
     s = random.choices(allowed, weights=[len(by[a]) for a in allowed])[0]
-    return random.choice(by[s])
+    return random.choice([r for r in by[s] if r.get("priority", 2) == top])
 
 
 def next_slot(st, now):
