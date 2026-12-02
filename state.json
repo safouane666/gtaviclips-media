@@ -48,10 +48,10 @@
   "2026-12-04T21:00:00+01:00",
   "2026-12-05T17:00:00+01:00",
   "2026-12-05T21:00:00+01:00",
-  "2026-12-06T17:00:00+01:00"
+  "2026-12-06T17:00:00+01:00",
+  "2026-12-06T21:00:00+01:00"
  ],
  "recent": [
-  "Asmongold",
   "Freyja",
   "Speed",
   "Mikkaa",
@@ -60,10 +60,10 @@
   "Mikkaa",
   "Asmongold",
   "Kai Cenat",
-  "Freyja"
+  "Freyja",
+  "Speed"
  ],
  "recent_gender": [
-  "m",
   "f",
   "m",
   "f",
@@ -72,19 +72,10 @@
   "f",
   "m",
   "m",
-  "f"
+  "f",
+  "m"
  ],
  "booked": {
-  "freyja_002502": {
-   "slot": "2026-12-02T17:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_002502.mp4",
-   "posts": {
-    "6b0a134e2a2e4f66cae0c6eb": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
   "speed_011232": {
    "slot": "2026-12-02T21:00:00+01:00",
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_011232.mp4",
@@ -176,6 +167,20 @@
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_005512.mp4",
    "posts": {
     "6b0fa0b1a547c92df83ff107": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "speed_031838": {
+   "slot": "2026-12-06T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_031838.mp4",
+   "posts": {
+    "6b104968dfe8ae83e7a39a4e": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b1049693097a936572778e8": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -626,15 +631,26 @@
      "error": null
     }
    }
+  },
+  "freyja_002502": {
+   "slot": "2026-12-02T17:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_002502.mp4",
+   "posts": {
+    "6b0a134e2a2e4f66cae0c6eb": {
+     "service": "youtube",
+     "status": "sent",
+     "link": "https://www.youtube.com/watch?v=oiiuvgtnOd4",
+     "error": null
+    }
+   }
   }
  },
  "status": {
-  "checked": "2026-12-02T05:38+01:00",
-  "reels_waiting": 32,
+  "checked": "2026-12-02T17:37+01:00",
+  "reels_waiting": 31,
   "booked": 9
  },
  "tt_recent": [
-  "Asmongold",
   "Freyja",
   "Speed",
   "Kai Cenat",
@@ -643,10 +659,10 @@
   "Speed",
   "Freyja",
   "Mikkaa",
-  "Kai Cenat"
+  "Kai Cenat",
+  "Speed"
  ],
  "tt_recent_gender": [
-  "m",
   "f",
   "m",
   "m",
@@ -655,6 +671,7 @@
   "m",
   "f",
   "f",
+  "m",
   "m"
  ]
 }
