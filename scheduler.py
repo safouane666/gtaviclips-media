@@ -73,7 +73,7 @@ def pick(queue, st, tiktok):
     Avoid the last 3 streamers of that history and alternate male/female with its last post."""
     by = {}
     for r in queue.values():
-        if r["id"] not in st["booked"] and r["id"] not in st["done"]: by.setdefault(r["streamer"], []).append(r)
+        if r["id"] not in st["booked"] and r["id"] not in st["done"] and not r.get("skip"): by.setdefault(r["streamer"], []).append(r)
     if not by: return None
     hist, hist_g = (st["tt_recent"], st["tt_recent_gender"]) if tiktok else (st["recent"], st["recent_gender"])
     last = st["recent"][-1:]
@@ -136,7 +136,7 @@ def main():
             st["tt_recent"] = (st["tt_recent"] + [r["streamer"]])[-10:]
             st["tt_recent_gender"] = (st["tt_recent_gender"] + [r["gender"]])[-10:]
         log(f"slot {slot:%a %d %b %H:%M}: {r['id']} ({r['streamer']}) on {', '.join(p['service'] for p in posts.values())}")
-    left = sum(1 for r in queue if r not in st["booked"] and r not in st["done"])
+    left = sum(1 for r in queue if r not in st["booked"] and r not in st["done"] and not queue[r].get("skip"))
     st["status"] = {"checked": now.isoformat(timespec="minutes"), "reels_waiting": left, "booked": len(st["booked"])}
     STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False), encoding="utf-8")
 
