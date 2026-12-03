@@ -41,8 +41,11 @@ def gql(key, q, v):
 
 def build(svc, r, due):
     video = {"url": r["url"]}
-    if r.get("cover_offset_ms") is not None and svc in ("instagram", "tiktok"):
-        video["metadata"] = {"thumbnailOffset": int(r["cover_offset_ms"])}
+    # thumbnail (user 2026-12-03: an end-card frame was auto-picked): the hook title frame, never the outro
+    # Buffer cannot set YouTube thumbnails (thumbnailUrl refused, offset is IG/TikTok only), so YouTube auto-picks;
+    # the end card was removed from the videos so it can no longer be picked.
+    off = r.get("thumb_offset_ms", r.get("cover_offset_ms"))
+    if off is not None and svc in ("instagram", "tiktok"): video["metadata"] = {"thumbnailOffset": int(off)}
     inp = {"channelId": CH[svc], "text": r["youtube_desc"] if svc == "youtube" else r[svc], "schedulingType": "automatic",
            "mode": "customScheduled", "dueAt": due, "assets": [{"video": video}]}
     if svc == "instagram": inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
@@ -64,6 +67,7 @@ def check_posted(key, st, now):
         if all(i.get("status") in FINAL for i in b["posts"].values()):
             name = b["url"].rsplit("/", 1)[-1]
             subprocess.run(["gh", "release", "delete-asset", TAG, name, "-R", REPO, "-y"], capture_output=True)
+            subprocess.run(["gh", "release", "delete-asset", TAG, name.replace(".mp4", "_thumb.jpg"), "-R", REPO, "-y"], capture_output=True)
             st["done"][rid] = b; del st["booked"][rid]
 
 
