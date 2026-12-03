@@ -42,30 +42,37 @@
   "2026-12-01T21:00:00+01:00",
   "2026-12-02T17:00:00+01:00",
   "2026-12-05T17:00:00+01:00",
-  "2026-12-02T21:00:00+01:00"
+  "2026-12-02T21:00:00+01:00",
+  "2026-12-03T17:00:00+01:00",
+  "2026-12-03T21:00:00+01:00",
+  "2026-12-04T17:00:00+01:00",
+  "2026-12-04T21:00:00+01:00",
+  "2026-12-05T21:00:00+01:00",
+  "2026-12-06T17:00:00+01:00",
+  "2026-12-06T21:00:00+01:00"
  ],
  "recent": [
-  "Mikkaa",
-  "Freyja",
-  "Kai Cenat",
-  "Mikkaa",
-  "Asmongold",
-  "Kai Cenat",
-  "Freyja",
   "Speed",
   "Freyja",
+  "Kai Cenat",
+  "Mikkaa",
+  "CaseOh",
+  "Speed",
+  "Peanut",
+  "Kai Cenat",
+  "CaseOh",
   "Kai Cenat"
  ],
  "recent_gender": [
-  "f",
-  "f",
-  "m",
-  "f",
-  "m",
   "m",
   "f",
   "m",
   "f",
+  "m",
+  "m",
+  "m",
+  "m",
+  "m",
   "m"
  ],
  "booked": {
@@ -74,6 +81,92 @@
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/zackrawrr_008404.mp4",
    "posts": {
     "6b0e705a10c83b182a9d6536": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "missmikkaa__317264627541_035174": {
+   "slot": "2026-12-03T17:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/missmikkaa__317264627541_035174.mp4",
+   "posts": {
+    "6b11605d5da6c0f64cb571dd": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "caseoh_007428": {
+   "slot": "2026-12-03T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/caseoh_007428.mp4",
+   "posts": {
+    "6b11605e6d9f9c8fbe0af61d": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b11605f2cb063da83e2d915": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "speed_015152": {
+   "slot": "2026-12-04T17:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_015152.mp4",
+   "posts": {
+    "6b11605f6d9f9c8fbe0af678": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "theburntpeanut_028942": {
+   "slot": "2026-12-04T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/theburntpeanut_028942.mp4",
+   "posts": {
+    "6b1160605da6c0f64cb572df": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b11606129e4b8cede4854b8": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "kai_041042": {
+   "slot": "2026-12-05T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/kai_041042.mp4",
+   "posts": {
+    "6b1160612cb063da83e2da29": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b116062a852863982b32a61": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "caseoh_030542": {
+   "slot": "2026-12-06T17:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/caseoh_030542.mp4",
+   "posts": {
+    "6b1160626d9f9c8fbe0af781": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "kai_031496": {
+   "slot": "2026-12-06T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/kai_031496.mp4",
+   "posts": {
+    "6b11606329e4b8cede4855c1": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b1160642981d89f6ce7f00b": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -557,32 +650,32 @@
   }
  },
  "status": {
-  "checked": "2026-12-03T06:12+01:00",
-  "reels_waiting": 16,
-  "booked": 9
+  "checked": "2026-12-03T13:28+01:00",
+  "reels_waiting": 0,
+  "booked": 8
  },
  "tt_recent": [
-  "Speed",
-  "Kai Cenat",
-  "Mikkaa",
-  "Asmongold",
   "Speed",
   "Freyja",
   "Mikkaa",
   "Kai Cenat",
   "Speed",
-  "Freyja"
+  "Freyja",
+  "CaseOh",
+  "Peanut",
+  "Kai Cenat",
+  "Kai Cenat"
  ],
  "tt_recent_gender": [
   "m",
-  "m",
-  "f",
-  "m",
-  "m",
   "f",
   "f",
   "m",
   "m",
-  "f"
+  "f",
+  "m",
+  "m",
+  "m",
+  "m"
  ]
 }
