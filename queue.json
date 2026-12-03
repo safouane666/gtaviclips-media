@@ -819,7 +819,9 @@
   "youtube_desc": "Jason had to dance on stage in GTA 6… and Speed joined in 💀\n\n\"Yo Jason bro, are you serious?! … It's alright Jason, I'm gonna do it with you.\"\n🎥 Clip from IShowSpeed's GTA 6 stream (credit: @IShowSpeed)\n👉 Subscribe for daily GTA 6 clips 🌴\n\nRate Jason's dance 1-10 👇\n\n#GTA6 #GTA6Gameplay #IShowSpeed #Funny #GTAVI #Shorts",
   "priority": 2,
   "batch": "v3",
-  "score": 7
+  "score": 7,
+  "skip": true,
+  "rejected": "audio/video 144 s out of sync with captions (YouTube VOD offset) - re-rendered as speed_052918r"
  },
  "caseoh_007428": {
   "id": "caseoh_007428",
