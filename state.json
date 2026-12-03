@@ -49,10 +49,10 @@
   "2026-12-05T21:00:00+01:00",
   "2026-12-06T17:00:00+01:00",
   "2026-12-06T21:00:00+01:00",
-  "2026-12-02T21:00:00+01:00"
+  "2026-12-02T21:00:00+01:00",
+  "2026-12-07T17:00:00+01:00"
  ],
  "recent": [
-  "Speed",
   "Mikkaa",
   "Freyja",
   "Kai Cenat",
@@ -61,10 +61,10 @@
   "Kai Cenat",
   "Freyja",
   "Speed",
-  "Freyja"
+  "Freyja",
+  "Kai Cenat"
  ],
  "recent_gender": [
-  "m",
   "f",
   "f",
   "m",
@@ -73,7 +73,8 @@
   "m",
   "f",
   "m",
-  "f"
+  "f",
+  "m"
  ],
  "booked": {
   "missmikkaa_009028": {
@@ -172,15 +173,11 @@
     }
    }
   },
-  "freyja_018996": {
-   "slot": "2026-12-02T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_018996.mp4",
+  "kai_017848": {
+   "slot": "2026-12-07T17:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/kai_017848.mp4",
    "posts": {
-    "6b104e288ed48685f8438be0": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b104e2826f83a23d9d07527": {
+    "6b10fa2229c7a3183cd05d58": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -643,11 +640,29 @@
      "error": null
     }
    }
+  },
+  "freyja_018996": {
+   "slot": "2026-12-02T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_018996.mp4",
+   "posts": {
+    "6b104e288ed48685f8438be0": {
+     "service": "tiktok",
+     "status": "sent",
+     "link": "https://www.tiktok.com/@gtaviclips782/video/7714799090999086337?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+     "error": null
+    },
+    "6b104e2826f83a23d9d07527": {
+     "service": "youtube",
+     "status": "sent",
+     "link": "https://www.youtube.com/watch?v=fZyM7jPOkkw",
+     "error": null
+    }
+   }
   }
  },
  "status": {
-  "checked": "2026-12-02T17:58+01:00",
-  "reels_waiting": 13,
+  "checked": "2026-12-03T06:12+01:00",
+  "reels_waiting": 16,
   "booked": 9
  },
  "tt_recent": [
