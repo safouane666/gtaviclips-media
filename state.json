@@ -41,16 +41,8 @@
   "2026-12-01T17:00:00+01:00",
   "2026-12-01T21:00:00+01:00",
   "2026-12-02T17:00:00+01:00",
-  "2026-12-03T17:00:00+01:00",
-  "2026-12-03T21:00:00+01:00",
-  "2026-12-04T17:00:00+01:00",
-  "2026-12-04T21:00:00+01:00",
   "2026-12-05T17:00:00+01:00",
-  "2026-12-05T21:00:00+01:00",
-  "2026-12-06T17:00:00+01:00",
-  "2026-12-06T21:00:00+01:00",
-  "2026-12-02T21:00:00+01:00",
-  "2026-12-07T17:00:00+01:00"
+  "2026-12-02T21:00:00+01:00"
  ],
  "recent": [
   "Mikkaa",
@@ -77,107 +69,11 @@
   "m"
  ],
  "booked": {
-  "missmikkaa_009028": {
-   "slot": "2026-12-03T17:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/missmikkaa_009028.mp4",
-   "posts": {
-    "6b0b5ab75e276ead9fdd9f9f": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
-  "freyja_013819": {
-   "slot": "2026-12-03T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_013819.mp4",
-   "posts": {
-    "6b0c9db73e3c740122eca798": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b0c9db729c771e720ddf873": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
-  "kai_016628": {
-   "slot": "2026-12-04T17:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/kai_016628.mp4",
-   "posts": {
-    "6b0c9db8fdca5b48940776eb": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
-  "missmikkaa_014124": {
-   "slot": "2026-12-04T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/missmikkaa_014124.mp4",
-   "posts": {
-    "6b0e70580da1630b29d04cb5": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b0e7059d9c179bf355ff69d": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
   "zackrawrr_008404": {
    "slot": "2026-12-05T17:00:00+01:00",
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/zackrawrr_008404.mp4",
    "posts": {
     "6b0e705a10c83b182a9d6536": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
-  "kai_008037": {
-   "slot": "2026-12-05T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/kai_008037.mp4",
-   "posts": {
-    "6b0fa0af5cc14d2c86c5fa39": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b0fa0b0f77e1a4f4aaf29b1": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
-  "freyja_005512": {
-   "slot": "2026-12-06T17:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/freyja_005512.mp4",
-   "posts": {
-    "6b0fa0b1a547c92df83ff107": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
-  "speed_031838": {
-   "slot": "2026-12-06T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_031838.mp4",
-   "posts": {
-    "6b104968dfe8ae83e7a39a4e": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b1049693097a936572778e8": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
-  "kai_017848": {
-   "slot": "2026-12-07T17:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/kai_017848.mp4",
-   "posts": {
-    "6b10fa2229c7a3183cd05d58": {
      "service": "youtube",
      "status": "scheduled"
     }
