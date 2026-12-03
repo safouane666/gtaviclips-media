@@ -49,10 +49,10 @@
   "2026-12-04T21:00:00+01:00",
   "2026-12-05T21:00:00+01:00",
   "2026-12-06T17:00:00+01:00",
-  "2026-12-06T21:00:00+01:00"
+  "2026-12-06T21:00:00+01:00",
+  "2026-12-07T17:00:00+01:00"
  ],
  "recent": [
-  "Speed",
   "Freyja",
   "Kai Cenat",
   "Mikkaa",
@@ -61,13 +61,14 @@
   "Peanut",
   "Kai Cenat",
   "CaseOh",
-  "Kai Cenat"
+  "Kai Cenat",
+  "Speed"
  ],
  "recent_gender": [
-  "m",
   "f",
   "m",
   "f",
+  "m",
   "m",
   "m",
   "m",
@@ -167,6 +168,16 @@
      "status": "scheduled"
     },
     "6b1160642981d89f6ce7f00b": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "speed_061242r": {
+   "slot": "2026-12-07T17:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_061242r.mp4",
+   "posts": {
+    "6b11858c50865cf0574a715f": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -650,9 +661,9 @@
   }
  },
  "status": {
-  "checked": "2026-12-03T13:28+01:00",
+  "checked": "2026-12-03T16:06+01:00",
   "reels_waiting": 0,
-  "booked": 8
+  "booked": 9
  },
  "tt_recent": [
   "Speed",
