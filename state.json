@@ -50,10 +50,10 @@
   "2026-12-05T21:00:00+01:00",
   "2026-12-06T17:00:00+01:00",
   "2026-12-06T21:00:00+01:00",
-  "2026-12-07T17:00:00+01:00"
+  "2026-12-07T17:00:00+01:00",
+  "2026-12-07T21:00:00+01:00"
  ],
  "recent": [
-  "Kai Cenat",
   "Speed",
   "CaseOh",
   "Peanut",
@@ -62,7 +62,8 @@
   "Asmongold",
   "CaseOh",
   "Kai Cenat",
-  "Speed"
+  "Speed",
+  "FemmeFatalV"
  ],
  "recent_gender": [
   "m",
@@ -74,26 +75,9 @@
   "m",
   "m",
   "m",
-  "m"
+  "f"
  ],
  "booked": {
-  "missmikkaa__317264627541_035174": {
-   "slot": "2026-12-03T17:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/missmikkaa__317264627541_035174.mp4",
-   "posts": {
-    "6b11605d5da6c0f64cb571dd": {
-     "service": "youtube",
-     "status": "sent",
-     "link": "https://www.youtube.com/shorts/iM6ZNBHftrw",
-     "error": null
-    },
-    "6b1197e7c1fb491766730f84": {
-     "service": "tiktok",
-     "status": "scheduled",
-     "extra_slot": "2026-12-03T19:00:00+01:00"
-    }
-   }
-  },
   "caseoh_007428": {
    "slot": "2026-12-03T21:00:00+01:00",
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/caseoh_007428.mp4",
@@ -185,6 +169,20 @@
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_061242r.mp4",
    "posts": {
     "6b11abfb565576259350539f": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "femme2_002773f": {
+   "slot": "2026-12-07T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/femme2_002773f.mp4",
+   "posts": {
+    "6b11b26d410771d67efb79e5": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b11b26edb71701ab19b0cba": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -665,15 +663,33 @@
      "error": null
     }
    }
+  },
+  "missmikkaa__317264627541_035174": {
+   "slot": "2026-12-03T17:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/missmikkaa__317264627541_035174.mp4",
+   "posts": {
+    "6b11605d5da6c0f64cb571dd": {
+     "service": "youtube",
+     "status": "sent",
+     "link": "https://www.youtube.com/shorts/iM6ZNBHftrw",
+     "error": null
+    },
+    "6b1197e7c1fb491766730f84": {
+     "service": "tiktok",
+     "status": "sent",
+     "extra_slot": "2026-12-03T19:00:00+01:00",
+     "link": "https://tiktok.com/@gtaviclips782/video/7715139354456378644",
+     "error": null
+    }
+   }
   }
  },
  "status": {
-  "checked": "2026-12-03T18:50+01:00",
-  "reels_waiting": 0,
+  "checked": "2026-12-03T19:18+01:00",
+  "reels_waiting": 8,
   "booked": 9
  },
  "tt_recent": [
-  "Kai Cenat",
   "Mikkaa",
   "CaseOh",
   "Speed",
@@ -682,10 +698,10 @@
   "CaseOh",
   "Speed",
   "Asmongold",
-  "Kai Cenat"
+  "Kai Cenat",
+  "FemmeFatalV"
  ],
  "tt_recent_gender": [
-  "m",
   "f",
   "m",
   "m",
@@ -694,6 +710,7 @@
   "m",
   "m",
   "m",
-  "m"
+  "m",
+  "f"
  ]
 }
