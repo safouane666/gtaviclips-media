@@ -39,6 +39,17 @@ def gql(key, q, v):
         return {"errors": [{"message": f"HTTP {e.code}: {e.read().decode()[:300]}"}]}
 
 
+TT_AUDIENCE = ["#USA", "#UK", "#Canada", "#Australia", "#foryou"]   # English-speaking reach (user 2026-12-04;
+# Buffer/TikTok API has no location or language field, so it is done with hashtags)
+
+
+def caption(svc, r):
+    text = r["youtube_desc"] if svc == "youtube" else r[svc]
+    if svc == "tiktok":
+        low = text.lower(); text = text.rstrip() + "".join(f" {t}" for t in TT_AUDIENCE if t.lower() not in low)
+    return text
+
+
 def build(svc, r, due):
     video = {"url": r["url"]}
     # thumbnail (user 2026-12-03: an end-card frame was auto-picked): the hook title frame, never the outro
@@ -46,7 +57,7 @@ def build(svc, r, due):
     # the end card was removed from the videos so it can no longer be picked.
     off = r.get("thumb_offset_ms", r.get("cover_offset_ms"))
     if off is not None and svc in ("instagram", "tiktok"): video["metadata"] = {"thumbnailOffset": int(off)}
-    inp = {"channelId": CH[svc], "text": r["youtube_desc"] if svc == "youtube" else r[svc], "schedulingType": "automatic",
+    inp = {"channelId": CH[svc], "text": caption(svc, r), "schedulingType": "automatic",
            "mode": "customScheduled", "dueAt": due, "assets": [{"video": video}]}
     if svc == "instagram": inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
     elif svc == "youtube": inp["metadata"] = {"youtube": {"title": r["youtube_title"][:100], "privacy": "public",
