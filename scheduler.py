@@ -1,7 +1,7 @@
 """GTA VI Clips cloud scheduler (runs hourly on GitHub Actions; the user's PC can be off).
 
 Keeps Buffer's free-plan queue (max 10 per channel) topped up from queue.json:
-  YouTube at 17:00 and 21:00, TikTok at 21:00 (Instagram dropped 2026-11-24: account banned) (local time UTC+1).
+  one post a day at 21:00 on YouTube + TikTok (Instagram dropped 2026-11-24: account banned) (local time UTC+1).
   Never the same streamer twice in a row, prefer one not seen in the last 3, alternate male/female.
 After a slot has gone out on every network, the video is deleted from the GitHub release.
 State lives in state.json and is committed back by the workflow. Log: posting.log
@@ -14,7 +14,7 @@ API = "https://api.buffer.com"
 REPO, TAG = "safouane666/gtaviclips-media", "media"
 TZ = dt.timezone(dt.timedelta(hours=1))
 CH = {"instagram": "6afde4d0ece6dfde5f0ebac1", "tiktok": "6afe0407ece6dfde5f111eec", "youtube": "6afde355ece6dfde5f0eac8b"}
-POST_HOURS, YT_HOURS, TT_HOURS = {17, 21}, {17, 21}, {21}
+POST_HOURS, YT_HOURS, TT_HOURS = {21}, {21}, {21}   # one post a day, YouTube + TikTok together (user 2026-12-04)
 SERVICES = ("tiktok", "youtube")   # Instagram account banned (user, 2026-11-24)
 QUEUE_MAX, MAX_AHEAD = 9, dt.timedelta(days=7)
 FINAL = ("sent", "error", "removed")
@@ -79,8 +79,16 @@ def pick(queue, st, tiktok):
     for r in queue.values():
         if r["id"] not in st["booked"] and r["id"] not in st["done"] and not r.get("skip"): by.setdefault(r["streamer"], []).append(r)
     if not by: return None
-    hist, hist_g = (st["tt_recent"], st["tt_recent_gender"]) if tiktok else (st["recent"], st["recent_gender"])
-    last = st["recent"][-1:]
+    # history from what is really posted/booked, in slot order (stored lists keep stale entries after a rebook)
+    seq = sorted([b for b in list(st["done"].values()) + list(st["booked"].values()) if b.get("slot")], key=lambda b: b["slot"])
+    ids = {id(b): rid for rid, b in list(st["done"].items()) + list(st["booked"].items())}
+    rows = [(queue.get(ids[id(b)], {}), [i["service"] for i in b["posts"].values()]) for b in seq]
+    rows = [(q, sv) for q, sv in rows if q.get("streamer")]
+    all_h = [(q["streamer"], q.get("gender", "m")) for q, sv in rows]
+    tt_h = [(q["streamer"], q.get("gender", "m")) for q, sv in rows if "tiktok" in sv]
+    h = tt_h if tiktok else all_h
+    hist, hist_g = [x[0] for x in h], [x[1] for x in h]
+    last = [x[0] for x in all_h[-1:]]
     allowed = ([s for s in by if s not in hist[-3:] and s not in last] or [s for s in by if s not in last] or list(by))
     if hist_g:
         other = [s for s in allowed if by[s][0]["gender"] != hist_g[-1]]
