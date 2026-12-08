@@ -27,6 +27,15 @@ jobs:
         run: |
           mkdir -p analytics; f="analytics/$(date -u +%F).json"
           if [ -n "$YT_REFRESH_TOKEN" ] && [ ! -f "$f" ]; then python3 yt_monitor.py --days 28 --retention 10 --out "$f" || { echo "$(date -u +"%F %H:%M")  YouTube analytics FAILED - login probably expired: double-click E:\Clips\tools\renew_youtube_login.bat" >> posting.log; exit 1; }; fi
+      - name: Tag new YouTube Shorts (Buffer can't send tags)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PYTHONIOENCODING: utf-8
+        run: python3 yt_tags.py
       - name: Save state
         if: always()
         run: |
