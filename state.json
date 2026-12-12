@@ -58,10 +58,10 @@
   "2026-12-14T21:00:00+01:00",
   "2026-12-15T21:00:00+01:00",
   "2026-12-16T21:00:00+01:00",
-  "2026-12-17T21:00:00+01:00"
+  "2026-12-17T21:00:00+01:00",
+  "2026-12-18T21:00:00+01:00"
  ],
  "recent": [
-  "Hattie",
   "Kai Cenat",
   "FemmeFatalV",
   "Speed",
@@ -70,10 +70,10 @@
   "Kai Cenat",
   "FemmeFatalV",
   "CaseOh",
-  "Leekylo"
+  "Leekylo",
+  "Mikkaa"
  ],
  "recent_gender": [
-  "f",
   "m",
   "f",
   "m",
@@ -82,23 +82,10 @@
   "m",
   "f",
   "m",
-  "m"
+  "m",
+  "f"
  ],
  "booked": {
-  "femme2_002773f": {
-   "slot": "2026-12-11T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/femme2_002773f.mp4",
-   "posts": {
-    "6b132441d295acd3383ac56f": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b132443e6d8f4e4b9a9715c": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
   "speed_061242r": {
    "slot": "2026-12-12T21:00:00+01:00",
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_061242r.mp4",
@@ -178,6 +165,20 @@
      "status": "scheduled"
     },
     "6b1b41861f13833596bc3457": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "mikkaa3_007452": {
+   "slot": "2026-12-18T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/mikkaa3_007452.mp4",
+   "posts": {
+    "6b1d0a98bc9ba00e3256e8d6": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b1d0a98f30f22d706b63620": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -833,15 +834,32 @@
      "error": null
     }
    }
+  },
+  "femme2_002773f": {
+   "slot": "2026-12-11T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/femme2_002773f.mp4",
+   "posts": {
+    "6b132441d295acd3383ac56f": {
+     "service": "tiktok",
+     "status": "sent",
+     "link": "https://tiktok.com/@gtaviclips782/video/7718140041914109204",
+     "error": null
+    },
+    "6b132443e6d8f4e4b9a9715c": {
+     "service": "youtube",
+     "status": "sent",
+     "link": "https://www.youtube.com/shorts/kfuV7eFNwsw",
+     "error": null
+    }
+   }
   }
  },
  "status": {
-  "checked": "2026-12-11T17:31+01:00",
-  "reels_waiting": 9,
+  "checked": "2026-12-12T09:49+01:00",
+  "reels_waiting": 8,
   "booked": 7
  },
  "tt_recent": [
-  "Hattie",
   "Kai Cenat",
   "FemmeFatalV",
   "Speed",
@@ -850,10 +868,10 @@
   "Kai Cenat",
   "FemmeFatalV",
   "CaseOh",
-  "Leekylo"
+  "Leekylo",
+  "Mikkaa"
  ],
  "tt_recent_gender": [
-  "f",
   "m",
   "f",
   "m",
@@ -862,6 +880,7 @@
   "m",
   "f",
   "m",
-  "m"
+  "m",
+  "f"
  ]
 }
