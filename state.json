@@ -64,10 +64,10 @@
   "2026-12-20T21:00:00+01:00",
   "2026-12-21T21:00:00+01:00",
   "2026-12-22T21:00:00+01:00",
-  "2026-12-23T21:00:00+01:00"
+  "2026-12-23T21:00:00+01:00",
+  "2026-12-24T21:00:00+01:00"
  ],
  "recent": [
-  "Kai Cenat",
   "FemmeFatalV",
   "CaseOh",
   "Leekylo",
@@ -76,10 +76,10 @@
   "Peanut",
   "Fanum",
   "Mikkaa",
-  "shroud"
+  "shroud",
+  "Gingy"
  ],
  "recent_gender": [
-  "m",
   "f",
   "m",
   "m",
@@ -88,23 +88,10 @@
   "m",
   "m",
   "f",
-  "m"
+  "m",
+  "f"
  ],
  "booked": {
-  "leekylo_019898f": {
-   "slot": "2026-12-17T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/leekylo_019898f.mp4",
-   "posts": {
-    "6b1b4186ffb008d7258ca163": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b1b41861f13833596bc3457": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
   "mikkaa3_007452": {
    "slot": "2026-12-18T21:00:00+01:00",
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/mikkaa3_007452.mp4",
@@ -184,6 +171,20 @@
      "status": "scheduled"
     },
     "6b233a6fb6be098f5948473c": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "gingy1_002652r": {
+   "slot": "2026-12-24T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/gingy1_002652r.mp4",
+   "posts": {
+    "6b24481a27adaf6de52afb5e": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b24481bacfc73b3bbd4a5cc": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -947,15 +948,32 @@
      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
    }
+  },
+  "leekylo_019898f": {
+   "slot": "2026-12-17T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/leekylo_019898f.mp4",
+   "posts": {
+    "6b1b4186ffb008d7258ca163": {
+     "service": "tiktok",
+     "status": "sent",
+     "link": "https://tiktok.com/@gtaviclips782/video/7720366647269182728",
+     "error": null
+    },
+    "6b1b41861f13833596bc3457": {
+     "service": "youtube",
+     "status": "sent",
+     "link": "https://www.youtube.com/shorts/F19xlInzFS4",
+     "error": null
+    }
+   }
   }
  },
  "status": {
-  "checked": "2026-12-17T16:52+01:00",
-  "reels_waiting": 14,
+  "checked": "2026-12-17T21:37+01:00",
+  "reels_waiting": 13,
   "booked": 7
  },
  "tt_recent": [
-  "Kai Cenat",
   "FemmeFatalV",
   "CaseOh",
   "Leekylo",
@@ -964,10 +982,10 @@
   "Peanut",
   "Fanum",
   "Mikkaa",
-  "shroud"
+  "shroud",
+  "Gingy"
  ],
  "tt_recent_gender": [
-  "m",
   "f",
   "m",
   "m",
@@ -976,6 +994,7 @@
   "m",
   "m",
   "f",
-  "m"
+  "m",
+  "f"
  ]
 }
