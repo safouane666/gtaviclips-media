@@ -67,7 +67,8 @@
   "2026-12-23T21:00:00+01:00",
   "2026-12-24T21:00:00+01:00",
   "2026-12-25T21:00:00+01:00",
-  "2026-12-26T21:00:00+01:00"
+  "2026-12-26T21:00:00+01:00",
+  "2026-12-27T21:00:00+01:00"
  ],
  "recent": [
   "Leekylo",
@@ -187,6 +188,16 @@
      "status": "scheduled"
     },
     "6b26f6c4c7a6e541bdee9e74": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "speed_004448q_yt": {
+   "slot": "2026-12-27T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_004448q.mp4",
+   "posts": {
+    "6b26f94fba690c34a1ff19fd": {
      "service": "youtube",
      "status": "scheduled"
     }
