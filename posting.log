@@ -186,3 +186,7 @@
 2026-12-19 10:23  nick1_035196 -> tiktok FAILED: {}
 2026-12-19 10:23  nick1_035196 -> youtube FAILED: {}
 2026-12-19 09:23  YouTube analytics FAILED - login probably expired: double-click E:\Clips\tools\renew_youtube_login.bat
+2026-12-19 16:29  Buffer key check FAILED - is the BUFFER_API_KEY secret still valid?
+2026-12-19 16:29  nick1_035196 -> tiktok FAILED: {}
+2026-12-19 16:29  nick1_035196 -> youtube FAILED: {}
+2026-12-19 15:29  YouTube analytics FAILED - login probably expired: double-click E:\Clips\tools\renew_youtube_login.bat
