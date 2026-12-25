@@ -72,10 +72,10 @@
   "2026-12-28T21:00:00+01:00",
   "2026-12-29T21:00:00+01:00",
   "2026-12-30T21:00:00+01:00",
-  "2026-12-31T21:00:00+01:00"
+  "2026-12-31T21:00:00+01:00",
+  "2027-01-01T21:00:00+01:00"
  ],
  "recent": [
-  "Fanum",
   "Mikkaa",
   "shroud",
   "Gingy",
@@ -84,10 +84,10 @@
   "Hattie",
   "Peanut",
   "FemmeFatalV",
-  "NickEh30"
+  "NickEh30",
+  "ZpiicyPotate"
  ],
  "recent_gender": [
-  "m",
   "f",
   "m",
   "f",
@@ -96,23 +96,10 @@
   "f",
   "m",
   "f",
-  "m"
+  "m",
+  "f"
  ],
  "booked": {
-  "nick1_035196": {
-   "slot": "2026-12-25T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/nick1_035196.mp4",
-   "posts": {
-    "6b26f6c2cdca2b4c2a3d0c84": {
-     "service": "tiktok",
-     "status": "scheduled"
-    },
-    "6b26f6c2425e7504c45f3761": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
   "zpiicy1_010571r": {
    "slot": "2026-12-26T21:00:00+01:00",
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/zpiicy1_010571r.mp4",
@@ -188,6 +175,20 @@
      "status": "scheduled"
     },
     "6b2da49fa2e993389512cc78": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "zpiicy1_008865r": {
+   "slot": "2027-01-01T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/zpiicy1_008865r.mp4",
+   "posts": {
+    "6b2ef5e71190b2fe84c77f60": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b2ef5e773b72b98a4ded58b": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -1095,15 +1096,32 @@
      "error": null
     }
    }
+  },
+  "nick1_035196": {
+   "slot": "2026-12-25T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/nick1_035196.mp4",
+   "posts": {
+    "6b26f6c2cdca2b4c2a3d0c84": {
+     "service": "tiktok",
+     "status": "sent",
+     "link": "https://tiktok.com/@gtaviclips782/video/7723334901549878549",
+     "error": null
+    },
+    "6b26f6c2425e7504c45f3761": {
+     "service": "youtube",
+     "status": "sent",
+     "link": "https://www.youtube.com/shorts/s6a_M-lwVyU",
+     "error": null
+    }
+   }
   }
  },
  "status": {
-  "checked": "2026-12-25T18:49+01:00",
-  "reels_waiting": 7,
+  "checked": "2026-12-26T00:01+01:00",
+  "reels_waiting": 6,
   "booked": 7
  },
  "tt_recent": [
-  "Fanum",
   "Mikkaa",
   "shroud",
   "Gingy",
@@ -1112,10 +1130,10 @@
   "Hattie",
   "Peanut",
   "FemmeFatalV",
-  "NickEh30"
+  "NickEh30",
+  "ZpiicyPotate"
  ],
  "tt_recent_gender": [
-  "m",
   "f",
   "m",
   "f",
@@ -1124,6 +1142,7 @@
   "f",
   "m",
   "f",
-  "m"
+  "m",
+  "f"
  ]
 }
