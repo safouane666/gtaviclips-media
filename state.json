@@ -74,10 +74,10 @@
   "2026-12-30T21:00:00+01:00",
   "2026-12-31T21:00:00+01:00",
   "2027-01-01T21:00:00+01:00",
-  "2027-01-02T21:00:00+01:00"
+  "2027-01-02T21:00:00+01:00",
+  "2027-01-03T21:00:00+01:00"
  ],
  "recent": [
-  "shroud",
   "Gingy",
   "NickEh30",
   "ZpiicyPotate",
@@ -86,10 +86,10 @@
   "FemmeFatalV",
   "NickEh30",
   "ZpiicyPotate",
-  "shroud"
+  "shroud",
+  "FemmeFatalV"
  ],
  "recent_gender": [
-  "m",
   "f",
   "m",
   "m",
@@ -98,19 +98,10 @@
   "f",
   "m",
   "f",
-  "m"
+  "m",
+  "f"
  ],
  "booked": {
-  "speed_004448q_yt": {
-   "slot": "2026-12-27T21:00:00+01:00",
-   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_004448q.mp4",
-   "posts": {
-    "6b26f94fba690c34a1ff19fd": {
-     "service": "youtube",
-     "status": "scheduled"
-    }
-   }
-  },
   "hattie4_008356": {
    "slot": "2026-12-28T21:00:00+01:00",
    "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/hattie4_008356.mp4",
@@ -190,6 +181,20 @@
      "status": "scheduled"
     },
     "6b302a4608ffecf39ea1014e": {
+     "service": "youtube",
+     "status": "scheduled"
+    }
+   }
+  },
+  "femme4_014110": {
+   "slot": "2027-01-03T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/femme4_014110.mp4",
+   "posts": {
+    "6b3178c84276e63d63b20850": {
+     "service": "tiktok",
+     "status": "scheduled"
+    },
+    "6b3178c94276e63d63b20953": {
      "service": "youtube",
      "status": "scheduled"
     }
@@ -1133,15 +1138,26 @@
      "error": null
     }
    }
+  },
+  "speed_004448q_yt": {
+   "slot": "2026-12-27T21:00:00+01:00",
+   "url": "https://github.com/safouane666/gtaviclips-media/releases/download/media/speed_004448q.mp4",
+   "posts": {
+    "6b26f94fba690c34a1ff19fd": {
+     "service": "youtube",
+     "status": "sent",
+     "link": "https://www.youtube.com/shorts/ZZExbZIeGKY",
+     "error": null
+    }
+   }
   }
  },
  "status": {
-  "checked": "2026-12-27T16:25+01:00",
-  "reels_waiting": 5,
+  "checked": "2026-12-27T21:44+01:00",
+  "reels_waiting": 4,
   "booked": 7
  },
  "tt_recent": [
-  "shroud",
   "Gingy",
   "NickEh30",
   "ZpiicyPotate",
@@ -1150,10 +1166,10 @@
   "FemmeFatalV",
   "NickEh30",
   "ZpiicyPotate",
-  "shroud"
+  "shroud",
+  "FemmeFatalV"
  ],
  "tt_recent_gender": [
-  "m",
   "f",
   "m",
   "m",
@@ -1162,6 +1178,7 @@
   "f",
   "m",
   "f",
-  "m"
+  "m",
+  "f"
  ]
 }
